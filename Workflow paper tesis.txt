@@ -1,0 +1,52 @@
+pre_processing_dataset.ipynb		outputs complete_imbalanced_panel.csv
+pre_processing_vars.ipynb	Inputs Disaster_Data_Cleaned.xlsx	output Disaster_data_cleaned V3 toy.xlsx		which is required to use pre_processing_dataset.ipynb to produce complete_imbalanced_panel.csv
+
+
+Where does Disaster_Data_Cleaned.xlsx COME FROM?
+
+0 Disaster_Data_Cleaned.xlsx
+pre_processing_vars.ipynb
+1 Disaster_data_cleaned V3 toy.xlsx
+pre_processing_dataset.ipynb
+2 complete_unbalanced_panel.csv
+
+(entity specific cutoff)
+holdout_test_split.ipynb
+3 test_panel_scaled
+3 train_panel_scaled
+
+panel_block_bootstrap.ipynb
+
+4 bootstrap_samples/sample_001 to bootstrap_samples/sample_500 (valid for JPCMCI+, FSNN, BayesDCG, ACD)
+
+CIMExp/samplingCIM.r
+
+4 CIMExp/bootstrapped_samples/sample_1 to CIMExp/bootstrapped_samples/sample_500 (valid for CIM)
+
+CAUSAL MINING
+
+JPCMCIp/jpcmci_v2_ensemble.ipynb - estimates the causal graphs for all bootstrap samples for JPCMCI+, FSNN, BayesDCG, ACD
+BayesDCG/bayesDCG_implementation_parallel.r - ***** for JPCMCI+, FSNN, BayesDCG, ACD
+FSNN/FSNN ensemble.ipynb - ***** for JPCMCI+, FSNN, BayesDCG, ACD
+ACD/interactive_final.ipynb - ***** for JPCMCI+, FSNN, BayesDCG, ACD
+CIMExp/CIM_parallel.r - estimates the causal graphs for all bootstrap samples for CIM
+
+5 bootstrap graphs saved at
+A1 JPCMCIp/JPCMCI_Bootstrap_Graphs
+A2 FSNN/FSNN_Bootstrap_Graphs_1_5"
+A3 BayesDCG/bootstrap_graphs_csv
+A4 ACD/ACD_Bootstrap_graphs
+A5 CIMExp/bootstrapped_polarities
+
+The following notebook was used to aggregate the bootstrapped causal graphs
+graph_encoding_signs.ipynb 
+
+This creates
+6 ensemble_polarities_Algo1_Algo2_Algo3.xlsx
+
+GNN_evaluation_prior_polarities_v2.ipynb
+
+7 final_completed_polarities_Algo1_Algo2_Algo3.csv
+
+EN ESTE PASO DEBO GENERAR UN PRIOR COMPLETO Y EVALUAR SU PERFROMANCE USANDO GNN_evaluation_prior_polarities
+

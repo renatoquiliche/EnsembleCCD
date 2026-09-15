@@ -1,0 +1,12 @@
+"","Source_disaster_impacts_index","Source_disaster_frequency_index","Source_vulnerability_index","Source_gdp_per_capita","Source_pre_disaster_flows","Source_post_disaster_flows","Source_inequality","Source_Unemployment","Source_infrastructure","Source_trade_openness","Source_governance_index"
+"Target_disaster_impacts_index",0,0,0,0,0,0,0,0,0,0,0
+"Target_disaster_frequency_index",0,0,0,0,0,0,0,0,0,0,0
+"Target_vulnerability_index",0,0,0,0,0,0,0,0,0,0,-1
+"Target_gdp_per_capita",0,0,-1,0,0,0,-1,0,0,0,0
+"Target_pre_disaster_flows",0,0,0,1,0,0,0,0,0,0,0
+"Target_post_disaster_flows",0,0,0,0,0,0,1,0,0,0,0
+"Target_inequality",0,0,0,-1,0,0,0,0,-1,0,0
+"Target_Unemployment",0,0,0,1,0,0,0,0,0,0,0
+"Target_infrastructure",0,0,0,1,0,0,-1,0,0,0,0
+"Target_trade_openness",0,0,0,0,0,0,-1,0,0,0,0
+"Target_governance_index",0,0,-1,0,0,0,-1,0,0,0,0
